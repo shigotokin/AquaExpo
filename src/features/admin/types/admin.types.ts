@@ -26,6 +26,6 @@ export interface ListingModerationItem {
   title: string
   videoUrl: string
   price: number
-  status: 'PENDING' | 'APPROVED' | 'REJECTED' | 'FLAGGED'
+  status: 'PENDING' | 'APPROVED' | 'REJECTED' | 'FLAGGED' | 'REVISION_REQUESTED'
   aiHealthBadge: 'HEALTHY' | 'WARNING' | 'FLAGGED' | null
 }
